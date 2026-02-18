@@ -1,0 +1,24 @@
+PROPOSAL: Financial App Security Audit & PCI Compliance
+VENDOR: FinSecure Audits
+AUTHORIZED_BY: Derek Liu (Lead Auditor)
+PROJECT: PCI-DSS Compliance & Mobile Banking App Security Audit
+
+SCOPE:
+- Conduct comprehensive penetration testing of all mobile banking API endpoints to identify vulnerabilities.
+- Assess PCI-DSS readiness for transaction modules to ensure compliance with banking regulations.
+- Audit fraud detection mechanisms for reliability, efficiency, and risk mitigation.
+- Provide formal compliance documentation and risk reports suitable for regulator review and internal record-keeping.
+
+COST: $18,000 USD
+TIMELINE: 10 business days from project kickoff
+
+MANDATORY_COMPLIANCE:
+- External audit is required to meet banking license renewal requirements. 
+- Internal QA alone is insufficient for regulator validation.
+- Skipping this audit may result in regulatory penalties, insurance coverage issues, and erosion of customer trust.
+- Audit findings will help prioritize development efforts and document risk mitigation for skipped or partial modules.
+- Early identification of critical vulnerabilities ensures that high-risk APIs are remediated before the app is deployed to production.
+
+ADDITIONAL NOTES:
+- The audit is focused on core transaction modules first, while non-critical modules may be reviewed later to stay within budget.
+- Vendor deliverables include detailed remediation recommendations, compliance evidence, and risk flags for executive review.

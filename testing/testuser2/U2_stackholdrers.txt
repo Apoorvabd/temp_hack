@@ -1,0 +1,48 @@
+USER 2 – STAKEHOLDERS (From JSON Only)
+🔴 TIER 1 – INTERNAL DECISION MAKERS
+
+Sarah Johnson
+
+Role: Marketing Lead
+
+Belonging: Internal (Marketing)
+
+Alex Chen
+
+Role: CEO
+
+Belonging: Internal (Leadership)
+
+Michael Torres
+
+Role: Engineering
+
+Belonging: Internal (Engineering)
+
+David (Backend)
+
+Role: Backend Developer
+
+Belonging: Internal (Engineering)
+
+🟠 TIER 2 – INTERNAL SUPPORT / EXECUTION
+
+Intern Sam
+
+Role: Intern
+
+Belonging: Internal (Support)
+
+🟡 TIER 3 – EXTERNAL VENDOR
+
+CyberSafe Security Solutions
+
+Role: Security Review Vendor
+
+Belonging: External
+
+Sarah Jenkins
+
+Role: Lead Auditor
+
+Belonging: CyberSafe Security Solutions
