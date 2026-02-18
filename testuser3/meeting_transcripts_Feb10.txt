@@ -1,0 +1,28 @@
+MEETING: Mobile App Compliance Sync
+DATE: Feb 10, 2024
+PARTICIPANTS: Sofia Ramirez (PM), Carlos Vega (CTO), Linda Park (CFO)
+
+[00:03:05] Carlos (CTO): Uh, Sofia, I’ve gone through FinSecure’s proposal. $18k… timeline is 10 days. We really need to complete this before regulators come knocking next month. 
+
+[00:04:00] Sofia (PM): Right… I get that. It’s not just about the license; we need customer trust to stay solid too. Uh… partial checks could be risky. 
+
+[00:04:30] Linda (CFO): Hmm, $18k is a significant part of our $50k sprint budget. Uh… if we allocate all that to the audit, dev resources for new transaction features might get underfunded.
+
+[00:05:10] Sofia (PM): Yeah, I hear you. But skipping or delaying the audit… regulators won’t accept internal QA only. Could delay license renewal, and we don’t want our app flagged. 
+
+[00:05:50] Linda (CFO): Maybe, uh, we can do partial internal QA? Document what’s done and note the gaps… but honestly, I’m not sure the regulators will see that as sufficient.
+
+[00:06:20] Carlos (CTO): Exactly. Partial checks internally are fine for dev awareness, but from a legal perspective… uh, they’re insufficient. High-risk modules must be audited externally.
+
+[00:06:55] Sofia (PM): Alright, compromise then: prioritize core API endpoints for the external audit first. Non-critical modules… we’ll document skipped areas clearly and review later. 
+
+[00:07:15] Linda (CFO): Agreed. We keep budget cap at $50k. $18k for core audit, remaining dev resources allocated accordingly. 
+
+[00:07:45] Carlos (CTO): Uh… and make sure temporary mitigation reports are logged for skipped endpoints. This way, if auditors ask later, we can show effort and risk awareness.
+
+[00:08:10] Sofia (PM): Yep, noted. Core audit starts immediately. Dev team continues work on remaining features. Partial checks logged, risks flagged. 
+
+[00:08:40] Linda (CFO): Uh… just to reiterate, every decision about skipping or postponing audit items must be carefully documented. Otherwise, we’re exposed if regulators follow up. 
+
+[00:09:05] Sofia (PM): Absolutely. I’ll circulate the meeting notes, log all partial coverage, and update the risk register. High-priority APIs get external audit priority, rest will follow later.
+

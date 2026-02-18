@@ -1,0 +1,41 @@
+🔴 TIER 1 – INTERNAL DECISION MAKERS
+
+Sofia Ramirez
+
+Role: Product Manager
+
+Belonging: Internal (Product)
+
+Carlos Vega
+
+Role: CTO
+
+Belonging: Internal (Technology)
+
+Linda Park
+
+Role: CFO
+
+Belonging: Internal (Finance)
+
+🟠 TIER 2 – INTERNAL EXECUTION
+
+Raj Mehta
+
+Role: Senior Developer
+
+Belonging: Internal (Engineering)
+
+🟡 TIER 3 – EXTERNAL VENDOR
+
+FinSecure Audits
+
+Role: Security Audit Vendor
+
+Belonging: External
+
+Derek Liu
+
+Role: Lead Auditor
+
+Belonging: FinSecure Audits
